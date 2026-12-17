@@ -2,7 +2,7 @@
 
 **OSCode × Google for Developers** · Saturday 19 December 2026 · Quad AI, Bengaluru
 
-Build a small AI agent on **Gemini 4 Hydrogen** with Google's **Agent Development Kit (ADK)** and put it live on **Cloud Run**. Your agent has to be working at a public URL by 1:45 PM to be judged.
+Build a small AI agent on **Gemini 4 Hydrogen** with Google's **Agent Development Kit (ADK)** and put it live on **Cloud Run**. You build in **pairs**, and your agent has to be working at a public URL by **2:30 PM** to be judged.
 
 ## What's inside
 
@@ -118,10 +118,30 @@ root_agent = Agent(
 
 Gemini 4 Hydrogen is on the **free tier** of the Gemini API, and nothing here needs GPUs, Vertex AI training, GKE or Cloud SQL. Set the $5 budget alert anyway, so you get an email if anything looks off.
 
-## Submitting (by 1:45 PM)
+## The day
 
-1. Your **live Cloud Run URL**, so judges can open it and try your agent.
-2. Your **public GitHub repo**. Check that `.env` is **not** in it, since `.gitignore` already excludes it.
+| Time | What happens |
+|---|---|
+| 11:00 AM | Check-in, credit check, find your partner and table |
+| 11:15 AM | GDE talk: what Gemini 4 and ADK change for builders |
+| 11:30 AM | Live build-along: an ADK agent deployed to Cloud Run |
+| 11:45 AM | Build time starts |
+| 12:45 PM | Prompt Golf break with snacks |
+| 1:30 PM | Lunch (keep building while you eat) |
+| **2:30 PM** | **Submissions close** |
+| 2:40 PM | Judging at the tables |
+| 2:55 PM | Top 5 demos on stage |
+| 3:10 PM | Winners and group photo |
+
+## Submitting (by 2:30 PM)
+
+One submission per pair, on the submission form:
+
+1. Your **team name and table number**
+2. Your **live Cloud Run URL**, so judges can open it and try your agent.
+3. Your **public GitHub repo**. Check that `.env` is **not** in it, since `.gitignore` already excludes it.
+
+At 2:30 mentors open every link, and only agents that work live go on to judging.
 
 **Judging:** does it work live on Google Cloud? How well does it use Gemini 4 and ADK? Would a real team actually use it?
 
