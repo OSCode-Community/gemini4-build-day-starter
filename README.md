@@ -93,7 +93,7 @@ Gemini 4 Hydrogen is on the **free tier** of the Gemini API, and nothing here ne
 |---|---|
 | 11:00 AM | Check-in, credit check, find your partner and table |
 | 11:15 AM | GDE talk: what Gemini 4 and ADK change for builders |
-| 11:30 AM | Live build-along: an ADK agent deployed to Cloud Run |
+| 11:30 AM | Deploy together: everyone deploys the starter agent, step by step |
 | 11:45 AM | Build time starts |
 | 12:45 PM | Prompt Golf break with snacks |
 | 1:30 PM | Lunch (keep building while you eat) |
