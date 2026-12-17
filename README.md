@@ -12,47 +12,16 @@ Build a small AI agent on **Gemini 4 Hydrogen** with Google's **Agent Developmen
 | `agents/monday_morning` | **Track 1, Monday Morning Agent.** Summarises a GitHub pull request for a reviewer. |
 | `agents/a2a_helper` + `agents/a2a_lead` | **Track 2, Agents That Talk.** The lead agent hands planning to the helper over A2A. |
 | `agents/read_everything` | **Track 3, Read Everything.** Reads the links and PDFs you give it and answers with citations. |
+| `SETUP.md` | **Start here:** the step-by-step setup guide for before Saturday. |
 | `setup.sh` | One-time Google Cloud setup: turns on the services and stores your API key as a secret. |
 | `deploy.sh` | Deploys one agent to Cloud Run and prints its live URL. |
 | `deploy_a2a.sh` | Deploys the two Track 2 agents and connects them. |
 
 Copy whichever example is closest to your idea, rename the folder, and make it yours.
 
-## Before Saturday (15 minutes)
+## Before Saturday (20 minutes)
 
-Follow the setup guide we shared to redeem your $5 credit, create a project and set a $5 budget alert. Then:
-
-**1. Open Cloud Shell.** Go to [console.cloud.google.com](https://console.cloud.google.com), pick your project, and click the **>_** icon (top right). It already has `gcloud`, Python and git, so there's nothing to install on your laptop.
-
-**2. Get the code**
-
-```bash
-git clone https://github.com/OSCode-Community/gemini4-build-day-starter.git gemini4-starter
-cd gemini4-starter
-python3 -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-**3. Add your keys.** Get a Gemini API key at [aistudio.google.com/apikey](https://aistudio.google.com/apikey), then:
-
-```bash
-cp .env.example .env
-nano .env        # paste your API key and your project ID, then Ctrl+O, Enter, Ctrl+X
-```
-
-**4. One-time cloud setup**
-
-```bash
-./setup.sh
-```
-
-**5. Deploy the blank agent once, to check everything works**
-
-```bash
-./deploy.sh agents/my_agent
-```
-
-The first deploy takes 3–5 minutes. When it prints `Your agent is live: https://...`, open the link, pick `my_agent` in the top-left and say hi. If that works, you're ready for Saturday.
+Follow **[SETUP.md](SETUP.md)** step by step. It walks you through redeeming your $5 credit, creating a project, setting a budget alert, getting a Gemini API key, and deploying a test agent, all from your browser.
 
 ## On the day
 
