@@ -28,10 +28,10 @@ Follow **[SETUP.md](SETUP.md)** step by step. It walks you through redeeming you
 **Try your agent locally first.** It's much faster than deploying every change:
 
 ```bash
-adk web agents
+adk web --port 8080 agents
 ```
 
-In Cloud Shell, click **Web Preview → Preview on port 8000**. Pick your agent from the drop-down and chat with it.
+In Cloud Shell, click **Web Preview → Preview on port 8080**. Pick your agent from the drop-down and chat with it.
 
 **Deploy when it works:**
 
