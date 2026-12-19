@@ -1,0 +1,24 @@
+{
+  "name": "risk_auditor",
+  "description": "Security and risk auditor for code changes. Returns a severity, a finding and source links for each risky item, and re-rates an item when the caller pushes back with context.",
+  "url": "http://localhost:8001/a2a/risk_auditor",
+  "version": "1.0.0",
+  "protocolVersion": "0.3.0",
+  "capabilities": {},
+  "defaultInputModes": ["text/plain"],
+  "defaultOutputModes": ["text/plain"],
+  "skills": [
+    {
+      "id": "audit",
+      "name": "Audit risky changes",
+      "description": "Message starting with AUDIT and lines 'ITEM n | file | what changed'. Returns 'ITEM n | SEVERITY | finding | sources'.",
+      "tags": ["security", "code-review", "dependencies"]
+    },
+    {
+      "id": "pushback",
+      "name": "Re-rate after push-back",
+      "description": "Message starting with PUSHBACK and lines 'ITEM n | severity | finding | ARGUMENT: ...'. Returns 'ITEM n | HOLD|LOWER|RAISE -> SEVERITY | reason | source'.",
+      "tags": ["security", "negotiation"]
+    }
+  ]
+}
